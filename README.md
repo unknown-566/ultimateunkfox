@@ -2,7 +2,7 @@
 
 ![Three players race across a frozen shipwreck while a mace sends a burning ring over the deck](images/race.jpg)
 
-A party parkour game for Paper 26.3. Everyone adds two items to the course, then races to the gold block. If everybody makes it, nobody scores.
+A party parkour game for Paper 1.20.6 to 26.4.1, except 26.4. Everyone adds two items to the course, then races to the gold block. If everybody makes it, nobody scores.
 
 This page holds the pictures for the plugin's Hangar page and the bug reports. The source code isn't here.
 
